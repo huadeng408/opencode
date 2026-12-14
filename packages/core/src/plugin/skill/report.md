@@ -27,9 +27,11 @@ diagnostics plus the context needed to reproduce and resolve it.
 5. Draft the issue in the standard format below.
 6. Publish it with GitHub CLI after the user confirms the title and body.
 
-Do not publish an issue without user confirmation. If GitHub CLI is not
-installed or not authenticated, explain the blocker and provide the exact issue
-title/body for the user.
+Do not publish an issue without user confirmation. Before using GitHub CLI,
+check `gh auth status --hostname github.com`. If `gh` is missing or not
+authenticated, skip the GitHub CLI steps and continue drafting. Give the user
+the exact title and body to post from their browser. Do not start an interactive
+login from a headless or SSH session.
 
 ## Standard Diagnostics
 
